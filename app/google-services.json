@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700154444649",
+    "project_id": "turfhub-8dc2c",
+    "storage_bucket": "turfhub-8dc2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700154444649:android:03d0be230b0688d9b75bf8",
+        "android_client_info": {
+          "package_name": "com.turfhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw6n0zbiwRyGG1R9lIgdmez3mt2BFQXfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

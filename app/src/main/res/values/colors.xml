@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- M3 TurfHub Green Theme -->
+    <color name="turfhub_green_dark">#0D631B</color>
+    <color name="turfhub_green_light">#BDEFBE</color>
+    <color name="turfhub_mint_bg">#F7FBF0</color>
+    
+    <color name="colorPrimary">#0D631B</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#2E7D32</color>
+    <color name="colorOnPrimaryContainer">#CBFFC2</color>
+    
+    <color name="colorSecondary">#3C6842</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#BDEFBE</color>
+    <color name="colorOnSecondaryContainer">#426E47</color>
+    
+    <color name="colorSurface">#F7FBF0</color>
+    <color name="colorOnSurface">#181D17</color>
+    <color name="colorSurfaceVariant">#E0E4DA</color>
+    <color name="colorOnSurfaceVariant">#40493D</color>
+    
+    <color name="colorOutline">#707A6C</color>
+    <color name="colorOutlineVariant">#BFCABA</color>
+    
+    <color name="colorError">#BA1A1A</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorErrorContainer">#FFDAD6</color>
+    <color name="colorOnErrorContainer">#93000A</color>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TurfHub">
+        <!-- Auth Activities -->
+        <activity android:name=".activities.auth.SplashActivity" />
+        <activity android:name=".activities.auth.LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".activities.auth.RegisterActivity" />
+
+        <!-- User Activities -->
+        <activity android:name=".activities.user.HomeActivity" />
+        <activity android:name=".activities.user.SearchResultsActivity" />
+        <activity android:name=".activities.user.TurfDetailsActivity" />
+        <activity android:name=".activities.user.SlotSelectionActivity" />
+        <activity android:name=".activities.user.BookingConfirmationActivity" />
+        <activity android:name=".activities.user.MyBookingsActivity" />
+        <activity android:name=".activities.user.ProfileActivity" />
+        <activity android:name=".activities.user.NotificationsActivity" />
+
+        <!-- Owner Activities -->
+        <activity android:name=".activities.owner.OwnerDashboardActivity" />
+        <activity android:name=".activities.owner.ManageSlotsActivity" />
+        <activity android:name=".activities.owner.ManageBookingsActivity" />
+        <activity android:name=".activities.owner.EarningsActivity" />
+        <activity android:name=".activities.owner.AddTurfActivity" />
+    </application>
+
+</manifest>
